@@ -1,0 +1,53 @@
+/* Noma Design System — VitePress overrides */
+
+:root {
+  --vp-c-brand-1: #ff3e20;
+  --vp-c-brand-2: #ff5a3d;
+  --vp-c-brand-3: #ff7a60;
+  --vp-c-brand-soft: rgba(255, 62, 32, 0.12);
+
+  --vp-font-family-base: "Manrope", "Inter", system-ui, sans-serif;
+  --vp-font-family-mono: "IBM Plex Mono", "Fira Code", monospace;
+}
+
+.dark {
+  --vp-c-bg: #13121a;
+  --vp-c-bg-soft: #1c1b25;
+  --vp-c-bg-mute: #23222e;
+  --vp-c-border: rgba(255, 255, 255, 0.07);
+  --vp-c-divider: rgba(255, 255, 255, 0.07);
+  --vp-c-text-1: #e8e6f2;
+  --vp-c-text-2: #9893b0;
+  --vp-c-text-3: #7e7a96;
+}
+
+/* Nav logo area */
+.VPNav .title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Sidebar active item */
+.VPSidebarItem.is-active > .item .link {
+  color: var(--vp-c-brand-1) !important;
+}
+
+/* Code blocks */
+.vp-code-group .tabs label {
+  font-family: var(--vp-font-family-mono);
+  font-size: 12px;
+}
+
+/* Home hero button */
+.VPButton.medium.brand {
+  background: var(--vp-c-brand-1);
+  border-color: var(--vp-c-brand-1);
+}
+
+.VPButton.medium.brand:hover {
+  background: var(--vp-c-brand-2);
+  border-color: var(--vp-c-brand-2);
+}
+
+/* Manrope font import */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap");
